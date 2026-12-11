@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **B3OS is now part of One B3IQ.**
+>
+> B3OS has evolved into [B3IQ](https://b3iq.org), combining GPU compute, serverless inference, and agent infrastructure on one account and API key. Active development and current releases now live there:
+>
+> - Platform and compute: [b3iq.org](https://b3iq.org)
+> - Documentation: [docs.b3iq.org](https://docs.b3iq.org)
+> - Starter agent templates: [b3iq.org/platform/templates](https://b3iq.org/platform/templates)
+> - Agent skills: [github.com/b3-fun/b3iq-skills](https://github.com/b3-fun/b3iq-skills)
+>
+> This repository remains available as a reference for legacy B3OS community actions.
+
 <p align="center">
   <img src="assets/b3os-logo.svg" alt="B3OS" width="240" />
 </p>
